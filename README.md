@@ -53,7 +53,7 @@ Created a policy named HR-Restrict Control Panel, linked it to the HR OU, and en
 ![Sign-in after unlock](Active%20Directory%20Lab/Active%20Directory%20Step%206%20p8.png)
 
 ## Problem I ran into
-The client's first ping to the domain controller timed out. The cause was [your real cause: the domain controller wasn't running yet]. After it was up, the ping succeeded and domain sign-in worked.
+The client's first ping to the domain controller timed out. The cause was due to the other domain being non-active once I booted up the other domain. After it was up, the ping succeeded and domain sign-in worked.
 
 ## What I learned
 - How OUs, groups, and Group Policy fit together
